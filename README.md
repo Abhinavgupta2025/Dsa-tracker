@@ -6,6 +6,28 @@ A personal full-stack DSA revision tracker with email reminders.
 
 ---
 
+## Quick Start with Docker (Recommended)
+
+Run the entire stack (PostgreSQL + Backend + Frontend) with a single command:
+
+```bash
+docker compose up --build
+```
+
+Then open **http://localhost:5173** in your browser.
+
+- The backend API is also exposed at **http://localhost:3001**
+- Database tables are pushed automatically via Prisma on startup, and data persists in a Docker volume (`pgdata`).
+- *(Optional)* To enable daily email reminders, copy `.env.example` to `.env` in the project root and fill in `EMAIL_USER`, `EMAIL_APP_PASSWORD`, and `MY_EMAIL` before running `docker compose up --build`.
+
+To stop the containers:
+
+```bash
+docker compose down
+```
+
+---
+
 ## Project Structure
 
 ```
